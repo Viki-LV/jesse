@@ -1,0 +1,68 @@
+.blog {
+  padding-bottom: clamp(40px, calc(-0.506px + 12.658vw), 200px);
+
+  &__top {
+    max-width: 486px;
+    margin: 0 auto;
+    margin-bottom: 65px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (max-width: $tablet) {
+      margin-bottom: 55px;
+    }
+    @media (max-width: $mobile) {
+      margin-bottom: 45px;
+    }
+
+    @media (max-width: $mobileSmall) {
+      margin-bottom: 35px;
+    }
+
+  }
+
+  &__title {
+    margin-bottom: 24px;
+  }
+
+  &__row {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: clamp(35px, calc(27.405px + 2.373vw), 65px);
+  }
+
+  &__item {
+    flex: 1 1 calc(33.333% - 24px);
+
+    @media (max-width: $mobile) {
+      flex: 1 1 100%;
+    }
+
+    &-image {
+      display: block;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    &-data {
+      font-family: $font-family;
+      font-weight: 400;
+      font-size: 18px;
+      color: #72908b;
+      margin-bottom: 9px;
+    }
+  }
+
+  &__button {
+    margin: 0 auto;
+  }
+
+  &__btn {
+    display: flex;
+    align-items: center;
+  }
+
+}

@@ -1,0 +1,15 @@
+{
+  "name": "jesse-site",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "scss": "sass scss/style.scss css/style.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}

@@ -1,0 +1,21 @@
+@import './abstracts/vars';
+@import './abstracts/fonts';
+@import './abstracts/mixin';
+@import './abstracts/settings';
+@import './abstracts/icons';
+
+@import './components/header';
+@import './components/hero';
+@import './components/marks';
+@import './components/about';
+@import './components/services';
+@import './components/portfolios';
+@import './components/review';
+@import './components/news';
+@import './components/blog';
+@import './components/contact';
+@import './components/footer';
+
+@import './common/title';
+@import './common/button';
+@import './common/text';

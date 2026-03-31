@@ -1,0 +1,231 @@
+.footer {
+  padding-top: clamp(60px, calc(37.215px + 7.12vw), 150px);
+  padding-bottom: clamp(20px, calc(14.43px + 1.741vw), 42px);
+
+  &__link {
+    font-size: 18px;
+    color: #053634;
+  }
+
+  &__body {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    @media (max-width: $desktop) {
+      flex-direction: column;
+      gap: 30px;
+    }
+  }
+
+  &__items {
+    display: flex;
+    gap: 15px;
+    max-width: 957px;
+    width: 100%;
+
+    @media(max-width: $mobile) {
+      flex-direction: column;
+      gap: 40px;
+    }
+  }
+
+  &__item {
+    flex: 1 1 378px;
+
+    @media(max-width: $mobile) {
+      flex: 1 1 100%;
+
+    }
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+
+    & img {
+      display: block;
+      width: 119px;
+    }
+
+    &-subtitle {
+      max-width: 402px;
+    }
+  }
+
+  &-title {
+    margin-bottom: 25px;
+  }
+  &__col {
+    flex: 1 1 129px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    &-links {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      align-items: flex-start;
+    }
+
+    &-link {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 220%;
+      text-transform: capitalize;
+      color: #053634;
+
+      &:hover {
+        font-weight: 400;
+      }
+    }
+  }
+
+  &__services {
+    flex: 1 1 218px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    &-links {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      align-items: flex-start;
+    }
+
+    &-link {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 220%;
+      text-transform: capitalize;
+      color: #053634;
+    }
+  }
+
+  &__contact {
+    flex: 1 1 291px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    &-link {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      align-items: flex-start;
+    }
+
+    &-email {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 250%;
+      color: #053634;
+    }
+
+    &-address {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 250%;
+      color: #053634;
+    }
+
+    &-number {
+      font-family: $font-family;
+      font-weight: 300;
+      font-size: 18px;
+      line-height: 250%;
+      color: #053634;
+    }
+  }
+
+  &__down {
+    padding: 35px 0 45px;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+
+    @media(max-width: $mobile) {
+      flex-direction: column;
+      gap: 30px;
+    }
+  }
+
+  &__text {
+    font-family: $font-family;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 220%;
+    color: #053634;
+  }
+
+  &__social {
+    display: flex;
+    gap: 35px;
+  }
+
+  &__link {
+    &.icon-fb {
+      color: #7c9994;
+    font-size: 14px;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      font-size: 24px;
+      color: #053634;
+    }
+    }
+
+    &.icon-inst {
+      color: #7c9994;
+      font-size: 14px;
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        font-size: 24px;
+        color: #053634
+      }
+    }
+
+    &.icon-link {
+      color: #7c9994;
+      font-size: 14px;
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        font-size: 24px;
+        color: #053634
+      }
+    }
+
+    &.icon-tw {
+      color: #7c9994;
+      font-size: 14px;
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        font-size: 24px;
+        color: #053634
+      }
+    }
+
+    &.icon-uniE900 {
+      color: #7c9994;
+      font-size: 14px;
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        font-size: 24px;
+        color: #053634
+      }
+    }
+  }
+}

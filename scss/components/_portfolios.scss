@@ -1,0 +1,66 @@
+.portfolios {
+  padding-top: clamp(40px, calc(4.557px + 11.076vw), 180px);
+  padding-bottom: clamp(40px, calc(-0.506px + 12.658vw), 200px);
+
+  &__top {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 595px;
+    text-align: center;
+    margin-bottom: 75px;
+
+    @media(max-width: $tablet) {
+      margin-bottom: 60px;
+    }
+    @media(max-width: $mobile) {
+      margin-bottom: 40px;
+    }
+  }
+
+  &__title {
+    margin-bottom: 24px;
+  }
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 100px;
+    gap: 72px;
+
+    @media(max-width: $tablet) {
+      margin-bottom: 70px;
+      gap: 35px;
+    }
+    @media(max-width: $mobile) {
+      margin-bottom: 50px;
+    }
+  }
+
+  &__item {
+    flex: 1 1 calc(33.333% - 72px);
+
+    @media (max-width: $mobile) {
+      flex: 1 1 100%;
+    }
+
+    & img {
+      display: block;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__button {
+    border: 1px solid #a4b7b1;
+    font-family: $font-family;
+    font-weight: 500;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #053634;
+    padding: 19px 32px;
+  }
+
+  &__body {
+    text-align: center;
+  }
+}

@@ -1,0 +1,70 @@
+/* 66, 48, 28, 26, 24, 18, */
+
+.title {
+  font-family: $second-family;
+  font-weight: 700;
+  line-height: 126%;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+  color: #053634;
+
+  &.title-h1 {
+    font-size: clamp(40px, calc(33.418px + 2.057vw), 66px)
+  }
+
+  &.title-h2 {
+    font-size: clamp(24px, calc(17.924px + 1.899vw), 48px);
+    position: relative;
+    z-index: 1;
+
+    &.title-h2--center {
+      &::after {
+        display: none;
+      }
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: -14px;
+      left: -37px;
+      width: 84px;
+      height: 84px;
+      background-color: #ebb017;
+      border-radius: 50%;
+      z-index: -1;
+
+      @media(max-width: $mobile) {
+        top: -10px;
+        left: 0;
+        width: 54px;
+        height: 54px;
+      }
+    }
+
+      @media(max-width: $mobile) {
+        padding-left: 20px;
+      }
+  }
+
+  &.title-h3 {
+    font-weight: 400;
+    font-size: clamp(15px, calc(11.709px + 1.028vw), 28px)
+  }
+
+  &.title-h4 {
+    font-weight: 400;
+    font-size: clamp(15px, calc(12.215px + 0.87vw), 26px)
+  }
+
+  &.title-h5 {
+    font-weight: 400;
+    font-size: clamp(15px, calc(12.722px + 0.712vw), 24px)
+  }
+
+  &.title-h6 {
+    font-weight: 400;
+    color: #72908b;
+    font-size: clamp(10px, calc(7.975px + 0.633vw), 18px)
+}
+}

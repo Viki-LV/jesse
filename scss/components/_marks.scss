@@ -1,0 +1,17 @@
+.marks {
+  padding-top: clamp(40px, calc(29.873px + 3.165vw), 80px);
+  padding-bottom: clamp(40px, calc(9.62px + 9.494vw), 160px);
+
+  &__col {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  &__icon {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+  }
+}

@@ -1,0 +1,92 @@
+.button {
+  font-family: $font-family;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+  }
+
+  &.button-transparent {
+    padding-block: clamp(10px, calc(7.975px + 0.633vw), 18px);
+    padding-left: clamp(20px, calc(16.962px + 0.949vw), 32px);
+    padding-right: 58px;
+    border: 1px solid #a4b7b1;
+    background-color: transparent;
+    transition: all 0.3s ease;
+
+    &::after {
+      content: "\e908";
+      font-family: 'icons';
+      font-size: 10px;
+      color: #053634;
+      right: 32px;
+      transition: all 0.3s ease;
+    }
+
+    @media (any-hover: hover) {
+      &:hover {
+        background-color: #053634;
+        color: #ffffff;
+
+        &::after {
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  &.button-dark {
+    color: #f8f6f1;
+    font-size: 16px;
+    background: #053634;
+
+    &.button--s {
+      padding: 27px 59px 27px 36px;
+      padding-block: clamp(10px, calc(5.696px + 1.345vw), 27px);
+      padding-right: 59px;
+      padding-left: clamp(16px, calc(10.937px + 1.582vw), 36px);
+      transition: all 0.3s ease;
+
+      &::after {
+        content: "\e906";
+        font-family: 'icons';
+        right: 36px;
+        color: #f8f6f1;
+        font-size: 13px;
+        transition: all 0.3s ease;
+      }
+
+      @media (any-hover: hover) {
+        &:hover {
+          background-color: #c2e9f1;
+          color: #053634;
+  
+          &::after {
+            color: #053634;
+          }
+        }
+      }
+    }
+
+    &.button--m {
+      font-size: 18px;
+      padding: 32px 80px;
+      padding-block: clamp(15px, calc(10.696px + 1.345vw), 32px);
+      padding-inline: clamp(40px, calc(29.873px + 3.165vw), 80px);
+
+      @media (any-hover: hover) {
+        &:hover {
+          background-color: #c2e9f1;
+          color: #053634;
+        }
+      }
+
+    }
+  }
+}

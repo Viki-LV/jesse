@@ -1,0 +1,85 @@
+.header {
+  padding: 16px 15px;
+
+  &.active {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 12px 0;
+    background-color: rgba( #fff, 0.6);
+    transition: all 0.3s ease-in-out;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+    display: block;
+    max-width: 100%;
+  }
+
+  &__col {
+    display: flex;
+    gap: 78px;
+
+
+    @media(max-width: $desktopBig) {
+      gap: 50px;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    gap: 38px;
+
+    @media(max-width: $desktop) {
+      position: fixed;
+      inset: 0;
+      height: 100svh;
+      width: 60%;
+      background-color: rgba(185, 214, 223, 0.9);
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 50px;
+      z-index: 100;
+      inset: 0;
+      visibility: hidden;
+      transform: translateY(-100);
+    }
+
+    &.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(0);
+    }
+
+    @media(max-width: $desktopBig) {
+      gap: 30px;
+    }
+
+    
+
+  }
+
+  &__buttons {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+  }
+
+  &__search {
+      fill: #053634;
+      font-size: 17px;
+  }
+
+  &__toogle {
+    fill: #053634;
+    font-size: 14px;
+  }
+}

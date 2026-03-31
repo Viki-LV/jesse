@@ -1,0 +1,56 @@
+.hero {
+
+  &__body {
+    display: flex;
+    @media (max-width: $mobile) {
+      flex-direction: column;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 30px;
+    padding-left: clamp(30px, calc(-620.571px + 41.071vw), 168px);
+    padding-right: clamp(30px, calc(-252.857px + 17.857vw), 90px);
+    background: #f0f1ea;
+    flex: 0 1 727px;
+
+    @media (max-width: $mobile) {
+      flex: 1 1 100%;
+    }
+  }
+
+
+  &__row {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    flex-basis: 559px;
+    padding: 93px 0;
+  }
+
+  &__title {
+    margin-bottom: 38px;
+  }
+
+  &__text {
+    margin-bottom: 42px;
+  }
+
+  &__image {
+    flex: 0 1 1193px;
+    & img {
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    max-width: 100%;
+    }
+
+    @media (max-width: $mobile) {
+      flex: 1 1 100%;
+    }
+  }
+}

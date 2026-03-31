@@ -1,0 +1,29 @@
+.contact {
+  padding-top: clamp(40px, calc(-0.506px + 12.658vw), 200px);
+  padding-bottom: clamp(60px, calc(37.215px + 7.12vw), 150px);
+  background: #f0f1ea;
+  background-image: url(../images/contact/bg.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    @media (max-width: $tablet) {
+      flex-direction: column;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__subtitle {
+    max-width: 671px;
+  }
+}
